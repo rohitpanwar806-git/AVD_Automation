@@ -1,0 +1,15 @@
+# Terraform Variables - Local Override File Template
+# 
+# DO NOT COMMIT THIS FILE - Add to .gitignore
+# This file is for local development only
+# 
+# Copy this to terraform.tfvars.local and fill in your values
+#
+
+admin_username  = "azureuser"
+admin_password  = "Your-Secure-Password-123!"
+
+# Optional: For domain-joined VMs
+# domain_name     = "contoso.com"
+# domain_user_upn = "admin@contoso.com"
+# domain_password = "Your-Domain-Password-123!"
